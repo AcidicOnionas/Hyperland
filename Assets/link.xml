@@ -1,0 +1,8 @@
+<linker>
+  <!-- Unity's native content loader calls this managed callback by name. -->
+  <assembly fullname="UnityEngine.ContentLoadModule">
+    <type fullname="Unity.Loading.ContentLoadingSystem">
+      <method name="ProcessResults" />
+    </type>
+  </assembly>
+</linker>
